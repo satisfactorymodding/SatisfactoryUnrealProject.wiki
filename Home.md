@@ -1,7 +1,7 @@
 Welcome to the Satisfactory Modding wiki! Here you can learn how to make mods for the game Satisfactory.
 
 Beginner Guides:
-* Setting up the development environment
+* [Setting up the development environment](https://github.com/satisfactorymodding/SatisfactoryUnrealProject/wiki/Setting-up-the-development-environment)
 * An examplanation of InitMod
 * Packaging your mod for testing
 * Creating an item
