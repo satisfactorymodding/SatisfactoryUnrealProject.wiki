@@ -1,1 +1,14 @@
 Welcome to the Satisfactory Modding wiki! Here you can learn how to make mods for the game Satisfactory.
+
+Beginner Guides:
+* Setting up the development environment
+* An examplanation of InitMod
+* Packaging your mod for testing
+* Creating an item
+* Creating a recipe
+* Creating a schematic
+* Creating a building
+* Packaging your mod for SMR
+
+Advanced Guides:
+*Coming Soon*
