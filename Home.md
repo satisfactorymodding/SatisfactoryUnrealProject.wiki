@@ -1,0 +1,1 @@
+Welcome to the Satisfactory Modding wiki! Here you can learn how to make mods for the game Satisfactory.
