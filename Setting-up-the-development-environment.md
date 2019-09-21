@@ -2,6 +2,9 @@
 Before you can start modding, you need to install the required tools. You'll need Unreal Engine 4.21.2 and WWise. You'll also need to download or clone the starter project repo, so you should do that now.
 ## Setting up Unreal Engine
 You can download Unreal Engine from the Epic Launcher. Simply click on the Unreal Engine tab and go to Versions. In the dropdown, **make sure to select 4.21.2.** Satisfactory won't load your mod if it's from a different version of UE4! When it's done installing, you'll be good to go!
+## Download the starter project
+[Starter Project](https://github.com/satisfactorymodding/SatisfactoryUnrealProject.git)  
+This can be put anywhere, I would recommend putting it in your documents folder after extracting it from its zip. 
 ## Setting up WWise
 First, get WWise from [here](https://www.audiokinetic.com/download/). You will need an account, so you should make one. For the company field, just type in `N/A` or something similar. Once it's installed, open it. Next, got to the Unreal Engine tab and browse for the .uproject file in your downloaded/clone repo, as so:
 ![](https://i.imgur.com/0gJsSje.png)
